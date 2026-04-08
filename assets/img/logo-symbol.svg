@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" role="img" aria-label="Space Cafe simbolo">
+  <path d="M100 6 L180 44 L180 122 Q180 168 100 204 Q20 168 20 122 L20 44 Z"
+        fill="#0C160E" stroke="#3DDC6A" stroke-width="3"/>
+  <path d="M100 16 L170 50 L170 120 Q170 160 100 193 Q30 160 30 120 L30 50 Z"
+        fill="none" stroke="#3DDC6A" stroke-width="1" stroke-opacity="0.25"/>
+  <circle cx="55" cy="55" r="2.5" fill="#3DDC6A" opacity="0.9"/>
+  <circle cx="150" cy="48" r="1.8" fill="#3DDC6A" opacity="0.7"/>
+  <circle cx="160" cy="80" r="1.2" fill="#3DDC6A" opacity="0.5"/>
+  <circle cx="42" cy="90" r="1.2" fill="#3DDC6A" opacity="0.5"/>
+  <circle cx="165" cy="140" r="1.5" fill="#3DDC6A" opacity="0.6"/>
+  <circle cx="38" cy="145" r="1.8" fill="#3DDC6A" opacity="0.6"/>
+  <circle cx="100" cy="112" r="26" fill="#0A1A0C" stroke="#3DDC6A" stroke-width="2.5"/>
+  <ellipse cx="100" cy="112" rx="44" ry="9" fill="none" stroke="#3DDC6A" stroke-width="2" stroke-opacity="0.35" transform="rotate(-15 100 112)"/>
+  <circle cx="100" cy="112" r="25" fill="#0A1A0C"/>
+  <path d="M58 106 Q100 123 142 106" fill="none" stroke="#3DDC6A" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="100" cy="112" rx="14" ry="5" fill="none" stroke="#3DDC6A" stroke-width="0.8" stroke-opacity="0.3"/>
+</svg>
